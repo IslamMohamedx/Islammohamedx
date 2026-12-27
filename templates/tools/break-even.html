@@ -1,0 +1,27 @@
+<div class="tool" data-tool="be">
+  <div class="grid">
+    <label>سعر البيع للعميل (جنيه)<input type="number" min="0" step="any" inputmode="decimal" data-in="price" value="650"></label>
+    <label>تكلفة المنتج عليك (جنيه)<input type="number" min="0" step="any" inputmode="decimal" data-in="cost" value="250"></label>
+    <label>الشحن والتغليف للأوردر (جنيه)<input type="number" min="0" step="any" inputmode="decimal" data-in="ship" value="70"></label>
+    <label>مصاريف تانية للأوردر <span class="hint">(عمولة، مكالمة تأكيد…)</span><input type="number" min="0" step="any" inputmode="decimal" data-in="other" value="20"></label>
+    <label>نسبة التأكيد % <span class="hint">(من الأوردرات اللي اتسجلت)</span><input type="number" min="1" max="100" step="any" inputmode="decimal" data-in="conf" value="75"></label>
+    <label>نسبة التسليم % <span class="hint">(من الأوردرات المتأكدة)</span><input type="number" min="1" max="100" step="any" inputmode="decimal" data-in="deliv" value="80"></label>
+    <label>رسوم المرتجع (جنيه) <span class="hint">(فوق شحن الذهاب، لو شركة الشحن بتاخدها)</span><input type="number" min="0" step="any" inputmode="decimal" data-in="ret" value="35"></label>
+  </div>
+  <div class="outs" aria-live="polite">
+    <div class="out"><span>صافي ربحك من الأوردر اللي اتسلّم</span><b data-out="unit">-</b></div>
+    <div class="out"><span>نسبة الأوردرات اللي بتتسلّم فعلًا</span><b data-out="netrate">-</b></div>
+    <div class="out good"><span>أعلى تكلفة لكل أوردر متسجّل في الإعلان (تعادل)</span><b data-out="maxcpa">-</b><small>لو تكلفة الـ Purchase في Ads Manager أعلى من كده، إنت بتخسر.</small></div>
+    <div class="out"><span>أعلى تكلفة لكل أوردر متسلّم</span><b data-out="maxcpd">-</b></div>
+    <div class="out"><span>ROAS التعادل (على المبيعات المتسجلة)</span><b data-out="beroas">-</b><small>أقل من كده يبقى خسارة.</small></div>
+  </div>
+</div>
+<h2>الحاسبة دي بتحسب إزاي؟</h2>
+<p>خد مثال الأرقام اللي فوق: من كل 100 أوردر بيتسجلوا من الإعلان، 75 بيتأكدوا، و80% منهم بيتسلّموا، يعني 60 أوردر بس بيدفعوا فعلًا. الربح الحقيقي بييجي من الـ 60 دول، والخسارة بتيجي من الـ 15 اللي اتشحنوا ورجعوا: دفعت شحنهم ومصاريفهم ورسوم الرجوع ومدفعوش حاجة.</p>
+<ul>
+  <li>ربح الأوردر المتسلّم = السعر − التكلفة − الشحن − المصاريف التانية.</li>
+  <li>تكلفة الأوردر المرتجع = الشحن + المصاريف التانية + رسوم المرتجع (المنتج نفسه بيرجع المخزن).</li>
+  <li>إجمالي الربح من 100 أوردر متسجل = (عدد المتسلّم × ربح الأوردر) − (عدد المرتجع × تكلفة المرتجع).</li>
+  <li>أعلى تكلفة لكل أوردر متسجل = إجمالي الربح ÷ 100. ده الرقم اللي تقارنه بتكلفة النتيجة في Ads Manager.</li>
+</ul>
+<p>اقرا الشرح كامل بأمثلة في <a href="/basics/budget/">درس الميزانية والربح</a>.</p>

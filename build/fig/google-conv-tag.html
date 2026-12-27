@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../figures/fig.css"><style>#fig{width:1100px}</style></head><body><div id="fig" class="t-google">
+<div class="win">
+  <div class="main">
+    <div class="grid2" style="gap:14px;align-items:start">
+      <div class="panel">
+        <div class="h4">Set up the Google tag</div>
+        <div class="opts">
+          <div class="opt" data-n="1"><div><b>Install with a website builder or CMS</b><span>Shopify, WooCommerce, Wix… Connect without editing code.</span></div></div>
+          <div class="opt on" data-n="2"><div><b>Install manually</b><span>Paste the code into the &lt;head&gt; of every page.</span></div></div>
+          <div class="opt" data-n="3"><div><b>Use Google Tag Manager</b><span>Add a Google tag in your GTM container.</span></div></div>
+        </div>
+      </div>
+      <div class="col" style="gap:8px">
+        <div class="small muted">Google tag · every page</div>
+        <div class="code"><span class="c">&lt;!-- Google tag (gtag.js) --&gt;</span>
+<span class="k">gtag</span>(<span class="s">'config'</span>, <span class="s">'AW-123456789'</span>);</div>
+        <div class="small muted" style="margin-top:6px">Event snippet · thank-you page</div>
+        <div class="code" data-n="4"><span class="k">gtag</span>(<span class="s">'event'</span>, <span class="s">'conversion'</span>, {
+  send_to: <span class="s">'AW-123456789/AbC-dEfGhIj'</span>,
+  value: <span class="s">650</span>,
+  currency: <span class="s">'EGP'</span>,
+  transaction_id: <span class="s">'10482'</span>
+});</div>
+      </div>
+    </div>
+  </div>
+</div>
+</div></body></html>

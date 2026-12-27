@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap page nolt">
+  <aside class="cnav" aria-label="خريطة الكورس">{{ cmap }}</aside>
+  <div>
+    <nav class="crumbs" aria-label="أنت هنا"><a href="/">الكورس</a><span class="sep">/</span><span>{{ m.full }}</span></nav>
+    <header class="mhead" style="padding-top:6px">
+      <div><span class="kc m">Ctrl</span><span class="kplus">+</span><span class="kc">{{ m.cap }}</span></div>
+      <h1>{{ m.full }}</h1>
+      <p>{{ m.pitch }}</p>
+    </header>
+    <ol class="llist" data-module="{{ m.key }}">
+      {% for l in m.lessons %}<li>{% if l.built %}<a href="{{ l.url }}" data-lid="{{ l.lid }}"><span><b>{{ l.title }}</b><small>{{ l.desc }}</small></span><span class="mins">{{ l.minutes|ar_n("دقيقة", "دقايق") }}</span></a>{% else %}<div class="soon"><span><b>{{ l.title }}</b><small>الدرس ده بيتجهز وهينزل قريب.</small></span><span class="mins">قريبًا</span></div>{% endif %}</li>
+      {% endfor %}
+    </ol>
+    {% if quiz %}
+    <section class="quiz" id="quiz" data-quiz="{{ m.key }}" aria-labelledby="qh">
+      <h2 id="qh">اختبر نفسك في {{ m.title }}</h2>
+      <p class="muted" style="color:var(--muted)">{{ quiz|length }} أسئلة. جاوب عليهم كلهم ودوس «صحّح». لو جبت {{ pass_mark }} أو أكتر بيتحسب لك الجزء ده في الشهادة.</p>
+      {% for q in quiz %}{% set qi = loop.index0 %}
+      <fieldset class="q" style="border:0;margin:0;padding-inline:0">
+        <legend class="qt">{{ loop.index }}. {{ q.q }}</legend>
+        {% for o in q.o %}<label><input type="radio" name="q{{ qi }}" value="{{ loop.index0 }}"><span>{{ o }}</span></label>{% endfor %}
+        <p class="ex" data-a="{{ q.a }}">{{ q.ex }}</p>
+      </fieldset>
+      {% endfor %}
+      <button class="btn btn-p" type="button" data-check>صحّح إجاباتي</button>
+      <p class="res" aria-live="polite"></p>
+    </section>
+    {% endif %}
+    {{ adbreak }}
+    {% if next_mod %}<nav class="pn" aria-label="الجزء اللي بعده"><a class="nx" href="/{{ next_mod.key }}/"><small>الجزء اللي بعده</small><b>{{ next_mod.full }}</b></a></nav>{% endif %}
+  </div>
+</div>
+{% endblock %}

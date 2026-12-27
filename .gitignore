@@ -1,0 +1,6 @@
+dist/
+__pycache__/
+*.pyc
+/tmp/
+*.creds.json
+tus-creds.json

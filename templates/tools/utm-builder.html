@@ -1,0 +1,30 @@
+<div class="tool" data-tool="utm">
+  <div class="grid">
+    <label style="grid-column:1/-1">رابط الصفحة<input type="url" inputmode="url" data-in="url" placeholder="https://mystore.com/product" value="https://mystore.com/product" dir="ltr"></label>
+    <label>المصدر utm_source<select data-in="src">
+      <option value="facebook">facebook</option><option value="instagram">instagram</option><option value="google">google</option>
+      <option value="youtube">youtube</option><option value="x">x</option><option value="linkedin">linkedin</option>
+      <option value="tiktok">tiktok</option><option value="whatsapp">whatsapp</option><option value="newsletter">newsletter</option>
+    </select></label>
+    <label>الوسيلة utm_medium<select data-in="med">
+      <option value="paid_social">paid_social (إعلان سوشيال)</option><option value="cpc">cpc (إعلان بحث)</option>
+      <option value="paid_video">paid_video (إعلان فيديو)</option><option value="display">display (بانر)</option>
+      <option value="social">social (بوست عادي)</option><option value="email">email</option><option value="referral">referral</option>
+    </select></label>
+    <label>اسم الحملة utm_campaign<input data-in="camp" value="winter_sale" dir="ltr"></label>
+    <label>المحتوى utm_content <span class="hint">(اختياري: الإعلان)</span><input data-in="cont" value="video_1" dir="ltr"></label>
+    <label>الكلمة utm_term <span class="hint">(اختياري)</span><input data-in="term" value="" dir="ltr"></label>
+  </div>
+  <div class="copyrow">
+    <output data-out="link">-</output>
+    <button class="btn btn-p btn-sm" type="button" data-copy>انسخ الرابط</button>
+  </div>
+  <p class="hint" data-utm-note style="margin-top:10px"></p>
+</div>
+<h2>نصايح للـ UTM</h2>
+<ul>
+  <li>اكتب كل القيم بالإنجليزي وحروف صغيرة ومن غير مسافات، واستخدم <code>_</code> بدل المسافة. Google Analytics بيعتبر <code>Facebook</code> و<code>facebook</code> مصدرين مختلفين.</li>
+  <li>في فيسبوك تقدر تستخدم المتغيرات الديناميكية في خانة <code>URL parameters</code> زي <code>{{ '{{' }}campaign.name{{ '}}' }}</code> و<code>{{ '{{' }}ad.name{{ '}}' }}</code> بدل ما تكتب الاسم بإيدك.</li>
+  <li>في جوجل لو التتبع التلقائي (auto-tagging) شغال، مش محتاج UTM غالبًا لأن GA4 بيعرف الحملة من gclid.</li>
+</ul>
+<p>اقرا الشرح كامل في <a href="/basics/tracking/">درس التتبع والبيكسل وUTM</a>.</p>

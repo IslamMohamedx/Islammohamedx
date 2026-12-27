@@ -1,0 +1,254 @@
+{
+ "/": {
+  "hash": "24b19478b1bc",
+  "lastmod": "2026-12-27"
+ },
+ "/about-ctrl/": {
+  "hash": "be633bfbeca6",
+  "lastmod": "2026-12-27"
+ },
+ "/basics/": {
+  "hash": "d32ddc588309",
+  "lastmod": "2026-12-27"
+ },
+ "/basics/budget/": {
+  "hash": "77de3136b139",
+  "lastmod": "2026-12-27"
+ },
+ "/basics/campaign-structure/": {
+  "hash": "56ed7c03af05",
+  "lastmod": "2026-12-27"
+ },
+ "/basics/choose-platform/": {
+  "hash": "780dc6c5683c",
+  "lastmod": "2026-12-27"
+ },
+ "/basics/creative/": {
+  "hash": "afb88d34e734",
+  "lastmod": "2026-12-27"
+ },
+ "/basics/media-buying/": {
+  "hash": "332d8e282d77",
+  "lastmod": "2026-12-27"
+ },
+ "/basics/metrics/": {
+  "hash": "e42555e64e02",
+  "lastmod": "2026-12-27"
+ },
+ "/basics/tracking/": {
+  "hash": "c2adab30a074",
+  "lastmod": "2026-12-27"
+ },
+ "/certificate/": {
+  "hash": "6e31e0fff0ac",
+  "lastmod": "2026-12-27"
+ },
+ "/glossary/": {
+  "hash": "c451cd8fb1db",
+  "lastmod": "2026-12-27"
+ },
+ "/google/": {
+  "hash": "6ba37249c0ef",
+  "lastmod": "2026-12-27"
+ },
+ "/google/ads-assets/": {
+  "hash": "3050ff99d16b",
+  "lastmod": "2026-12-27"
+ },
+ "/google/conversions/": {
+  "hash": "5f97fe8d0312",
+  "lastmod": "2026-12-27"
+ },
+ "/google/keywords/": {
+  "hash": "3511343b1284",
+  "lastmod": "2026-12-27"
+ },
+ "/google/optimize/": {
+  "hash": "282e5fbd07b6",
+  "lastmod": "2026-12-27"
+ },
+ "/google/pmax-demand-gen/": {
+  "hash": "160ed4a430d1",
+  "lastmod": "2026-12-27"
+ },
+ "/google/search-campaign/": {
+  "hash": "2023497f2cf1",
+  "lastmod": "2026-12-27"
+ },
+ "/google/setup/": {
+  "hash": "037a450f7967",
+  "lastmod": "2026-12-27"
+ },
+ "/instagram/": {
+  "hash": "f3e3ea3f01c6",
+  "lastmod": "2026-12-27"
+ },
+ "/instagram/boost/": {
+  "hash": "10d809a4460c",
+  "lastmod": "2026-12-27"
+ },
+ "/instagram/professional/": {
+  "hash": "9f5fb714c3ff",
+  "lastmod": "2026-12-27"
+ },
+ "/instagram/reels-stories/": {
+  "hash": "4da89ca881a8",
+  "lastmod": "2026-12-27"
+ },
+ "/linkedin/": {
+  "hash": "0575949562ae",
+  "lastmod": "2026-12-27"
+ },
+ "/linkedin/campaign/": {
+  "hash": "4b44ebd9e7c2",
+  "lastmod": "2026-12-27"
+ },
+ "/linkedin/insight-tag/": {
+  "hash": "43a65a61d114",
+  "lastmod": "2026-12-27"
+ },
+ "/linkedin/lead-gen/": {
+  "hash": "1cb7088adb65",
+  "lastmod": "2026-12-27"
+ },
+ "/linkedin/setup/": {
+  "hash": "0be839c094a2",
+  "lastmod": "2026-12-27"
+ },
+ "/meta/": {
+  "hash": "eef4b17af0e8",
+  "lastmod": "2026-12-27"
+ },
+ "/meta/ad-set/": {
+  "hash": "17f7e858a770",
+  "lastmod": "2026-12-27"
+ },
+ "/meta/ad/": {
+  "hash": "7b71443965de",
+  "lastmod": "2026-12-27"
+ },
+ "/meta/ads-manager/": {
+  "hash": "f75fd418e63c",
+  "lastmod": "2026-12-27"
+ },
+ "/meta/audiences/": {
+  "hash": "a0e5e64fa88e",
+  "lastmod": "2026-12-27"
+ },
+ "/meta/campaign/": {
+  "hash": "5259957f3a5a",
+  "lastmod": "2026-12-27"
+ },
+ "/meta/leads/": {
+  "hash": "94dcd6b9af40",
+  "lastmod": "2026-12-27"
+ },
+ "/meta/messages/": {
+  "hash": "8d148cfb3b8f",
+  "lastmod": "2026-12-27"
+ },
+ "/meta/payment/": {
+  "hash": "aab0af022551",
+  "lastmod": "2026-12-27"
+ },
+ "/meta/pixel/": {
+  "hash": "bd5e9d3e92f5",
+  "lastmod": "2026-12-27"
+ },
+ "/meta/problems/": {
+  "hash": "bc2e1c21b48d",
+  "lastmod": "2026-12-27"
+ },
+ "/meta/results/": {
+  "hash": "def3f0519c07",
+  "lastmod": "2026-12-27"
+ },
+ "/meta/sales/": {
+  "hash": "365194ddc4ae",
+  "lastmod": "2026-12-27"
+ },
+ "/meta/setup/": {
+  "hash": "858e49515691",
+  "lastmod": "2026-12-27"
+ },
+ "/next/": {
+  "hash": "baeca7fa1d18",
+  "lastmod": "2026-12-27"
+ },
+ "/next/career/": {
+  "hash": "b897d6caa8ec",
+  "lastmod": "2026-12-27"
+ },
+ "/next/checklist/": {
+  "hash": "47709327ea4a",
+  "lastmod": "2026-12-27"
+ },
+ "/next/scaling/": {
+  "hash": "a8418f0d6b28",
+  "lastmod": "2026-12-27"
+ },
+ "/next/testing/": {
+  "hash": "c692293ad3dc",
+  "lastmod": "2026-12-27"
+ },
+ "/privacy/": {
+  "hash": "27b5f8e1479a",
+  "lastmod": "2026-12-27"
+ },
+ "/tools/": {
+  "hash": "93d3e434a3ee",
+  "lastmod": "2026-12-27"
+ },
+ "/tools/ads-calculator/": {
+  "hash": "443e14bfd5ba",
+  "lastmod": "2026-12-27"
+ },
+ "/tools/break-even/": {
+  "hash": "fc19a994ce00",
+  "lastmod": "2026-12-27"
+ },
+ "/tools/utm-builder/": {
+  "hash": "e07c6ed7975e",
+  "lastmod": "2026-12-27"
+ },
+ "/x/": {
+  "hash": "a5b44d7a3d1e",
+  "lastmod": "2026-12-27"
+ },
+ "/x/campaign/": {
+  "hash": "c6c72ab71225",
+  "lastmod": "2026-12-27"
+ },
+ "/x/creative-pixel/": {
+  "hash": "b6222f98f6ea",
+  "lastmod": "2026-12-27"
+ },
+ "/x/setup/": {
+  "hash": "bed00f67fc89",
+  "lastmod": "2026-12-27"
+ },
+ "/youtube/": {
+  "hash": "afaa1883b3a4",
+  "lastmod": "2026-12-27"
+ },
+ "/youtube/channel/": {
+  "hash": "088b86ed066c",
+  "lastmod": "2026-12-27"
+ },
+ "/youtube/creative/": {
+  "hash": "3fd98988815c",
+  "lastmod": "2026-12-27"
+ },
+ "/youtube/formats/": {
+  "hash": "55a427c56c1a",
+  "lastmod": "2026-12-27"
+ },
+ "/youtube/promote/": {
+  "hash": "683e0a038385",
+  "lastmod": "2026-12-27"
+ },
+ "/youtube/video-campaign/": {
+  "hash": "07496db4e115",
+  "lastmod": "2026-12-27"
+ }
+}

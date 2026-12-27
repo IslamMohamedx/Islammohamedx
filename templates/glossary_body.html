@@ -1,0 +1,6 @@
+<input class="gl-search" type="search" placeholder="دوّر على مصطلح… مثلًا ROAS أو جمهور" aria-label="دوّر في القاموس" data-gl-search>
+<dl class="gl" data-gl>
+{% for en, ar, d in terms %}
+  <div data-term="{{ (en ~ ' ' ~ ar)|lower }}"><dt id="{{ en|lower|replace(' ', '-')|replace('/', '-')|replace('+', 'plus')|replace('(', '')|replace(')', '')|replace('.', '') }}"><span class="ltr">{{ en }}</span><span>{{ ar }}</span></dt><dd>{{ d }}</dd></div>
+{% endfor %}
+</dl>

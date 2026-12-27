@@ -1,0 +1,16 @@
+<div class="cmap">
+{% for m in MODULES %}
+  <a class="mh" href="/{{ m.key }}/" style="--m:{{ m.color }}"><span class="kc m">{{ m.cap }}</span>{{ m.full }}</a>
+  <ol style="--m:{{ m.color }}">
+    {% for l in m.lessons %}<li>{% if l.built %}<a href="{{ l.url }}" data-lid="{{ l.lid }}">{{ l.nav }}</a>{% else %}<span>{{ l.nav }} (قريبًا)</span>{% endif %}</li>
+    {% endfor %}
+  </ol>
+{% endfor %}
+  <div class="extra">
+    <a class="mh" href="/tools/"><span class="kc">%</span>الأدوات</a>
+    <ol>{% for t in TOOLS %}<li><a href="/tools/{{ t.slug }}/">{{ t.nav }}</a></li>{% endfor %}
+      <li><a href="/glossary/">قاموس المصطلحات</a></li>
+      <li><a href="/certificate/">شهادة الإتمام</a></li>
+    </ol>
+  </div>
+</div>

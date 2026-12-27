@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ar-EG" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.desc }}">
+<link rel="canonical" href="{{ page.url }}">
+<meta name="robots" content="{{ page.robots or 'index,follow,max-image-preview:large' }}">
+<meta name="theme-color" content="#171717">
+<meta name="author" content="CTRL Solutions">
+<meta property="og:type" content="{{ 'article' if page.article else 'website' }}">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="كورس الميديا باينج — برعاية CTRL Solutions">
+<meta property="og:title" content="{{ page.og_title or page.title }}">
+<meta property="og:description" content="{{ page.desc }}">
+<meta property="og:url" content="{{ page.url }}">
+<meta property="og:image" content="{{ S.base }}/assets/og/{{ page.og }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+{% if page.article %}<meta property="article:published_time" content="{{ S.published }}">
+<meta property="article:modified_time" content="{{ page.updated }}">
+{% endif %}<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/plex-arabic-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/alexandria-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/{{ css }}">
+<script type="application/ld+json">{{ page.jsonld }}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ S.ga4 }}');
+!function(f,n){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[]}(window);
+fbq('init','{{ S.pixel }}');fbq('track','PageView');
+!function(w,d){var on=0;function go(){if(on)return;on=1;['https://www.googletagmanager.com/gtag/js?id={{ S.ga4 }}','https://connect.facebook.net/en_US/fbevents.js'].forEach(function(u){var s=d.createElement('script');s.async=1;s.src=u;d.head.appendChild(s)})}
+function soon(){w.requestIdleCallback?w.requestIdleCallback(go,{timeout:1500}):setTimeout(go,300)}
+d.readyState==='complete'?soon():w.addEventListener('load',soon);['pointerdown','keydown','scroll'].forEach(function(e){w.addEventListener(e,go,{once:!0,passive:!0})})}(window,document);</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id={{ S.pixel }}&ev=PageView&noscript=1" alt=""></noscript>
+</head>
+<body style="--m:{{ page.color or '#fa675f' }}"{% if page.lid %} data-lesson="{{ page.lid }}"{% endif %}>
+<a class="skip" href="#main">انتقل للمحتوى</a>
+<div class="ribbon"><div class="wrap"><span>هذا الشرح برعاية {{ logo }}<span class="visually-hidden">CTRL Solutions</span><span class="rb-long"> — شركة إعلانات وتسويق في مصر</span></span><a href="/about-ctrl/">اعرف CTRL</a></div></div>
+<header class="hdr">
+  <div class="wrap">
+    <button class="menu-btn" type="button" aria-label="خريطة الكورس" aria-controls="drawer" aria-expanded="false" data-drawer-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    <a class="brand" href="/"><span class="kc m">Ctrl</span><span>كورس الميديا باينج<small>مجاني · برعاية CTRL Solutions</small></span></a>
+    <nav class="hnav" aria-label="القائمة">
+      <a href="/#modules"{% if page.nav == 'course' %} aria-current="page"{% endif %}>الدروس</a>
+      <a href="/tools/"{% if page.nav == 'tools' %} aria-current="page"{% endif %}>الأدوات</a>
+      <a href="/glossary/"{% if page.nav == 'glossary' %} aria-current="page"{% endif %}>القاموس</a>
+      <a href="/certificate/"{% if page.nav == 'cert' %} aria-current="page"{% endif %}>الشهادة</a>
+      <a href="/about-ctrl/"{% if page.nav == 'ctrl' %} aria-current="page"{% endif %}>عن CTRL</a>
+    </nav>
+    <a class="btn btn-wa btn-sm" href="{{ wa(page.wa or WA_DEFAULT) }}" target="_blank" rel="noopener" data-wa="header">{{ wa_icon }}<span>اسأل CTRL</span></a>
+  </div>
+  {% if page.lid %}<div class="prog" aria-hidden="true"><span></span></div>{% endif %}
+</header>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="scrim" data-drawer-close></div>
+  <nav class="sheet" aria-label="خريطة الكورس">
+    <button class="btn btn-sm close" type="button" data-drawer-close>إغلاق</button>
+    {{ cmap }}
+  </nav>
+</div>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<footer class="ftr">
+  <div class="wrap cols">
+    <div>
+      <div class="spons">{{ logo }}<span>راعي الكورس</span></div>
+      <p>كورس الميديا باينج مجاني بالعربي، بيشرح إعلانات فيسبوك وإنستجرام وجوجل ويوتيوب وX ولينكد إن خطوة بخطوة بالصور. الشرح ده برعاية CTRL Solutions، شركة مصرية للإعلانات الممولة والمحتوى والمتاجر والتطبيقات.</p>
+      <p><a href="{{ wa(WA_DEFAULT) }}" target="_blank" rel="noopener" data-wa="footer">واتساب CTRL: {{ S.wa }}</a></p>
+    </div>
+    <div>
+      <h2>أجزاء الكورس</h2>
+      <ul>{% for m in MODULES %}<li><a href="/{{ m.key }}/">{{ m.full }}</a></li>{% endfor %}</ul>
+    </div>
+    <div>
+      <h2>أدوات مجانية</h2>
+      <ul>{% for t in TOOLS %}<li><a href="/tools/{{ t.slug }}/">{{ t.nav }}</a></li>{% endfor %}
+        <li><a href="/glossary/">قاموس مصطلحات الإعلانات</a></li>
+        <li><a href="/certificate/">شهادة إتمام الكورس</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>CTRL Solutions</h2>
+      <ul>
+        <li><a href="https://ctrlsolutions-eg.com/ar/" rel="noopener">موقع CTRL Solutions</a></li>
+        <li><a href="/about-ctrl/">إنجازات CTRL وشغلها</a></li>
+        <li><a href="https://web.ctrlsolutions-eg.com/" rel="noopener">تصميم مواقع ومتاجر</a></li>
+        <li><a href="https://apps.ctrlsolutions-eg.com/" rel="noopener">برمجة تطبيقات</a></li>
+        <li><a href="https://publish.ctrlsolutions-eg.com/" rel="noopener">رفع التطبيقات على المتاجر</a></li>
+        <li><a href="https://apps.apple.com/app/id6850758513" rel="noopener">أبلكيشن CTRL على الآيفون</a></li>
+      </ul>
+    </div>
+    <p class="legal">© {{ year }} CTRL Solutions. كل الحقوق محفوظة. أسماء المنصات وعلاماتها التجارية ملك أصحابها، والكورس مش تابع لأي منصة منهم. صور الشاشات في الكورس رسومات توضيحية بأسماء الأزرار الحقيقية، والمنصات بتغيّر شكل الشاشات من وقت للتاني. آخر مراجعة للشرح: {{ S.updated_ar }}. <a href="/privacy/">سياسة الخصوصية</a></p>
+  </div>
+</footer>
+<a class="fab" href="{{ wa(page.wa or WA_DEFAULT) }}" target="_blank" rel="noopener" aria-label="كلّم CTRL على واتساب" data-wa="fab">{{ wa_icon }}</a>
+<div class="lb" id="lb" role="dialog" aria-label="الصورة بالحجم الكامل" hidden><img alt=""></div>
+<script src="/assets/{{ js }}" defer></script>
+</body>
+</html>

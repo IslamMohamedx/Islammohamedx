@@ -1,0 +1,32 @@
+<!-- {"w": 1080, "theme": "t-meta", "alt": "طرق تركيب البيكسل: ربط جاهز مع منصة المتجر، أو تركيب الكود يدويًا، ومثال لكود البيكسل الأساسي وحدث Purchase بالقيمة والعملة"} -->
+<div class="win">
+  <div class="main">
+    <div class="grid2" style="gap:14px;align-items:start">
+      <div class="col" style="gap:12px">
+        <div class="panel">
+          <div class="h4">Set up the Meta Pixel</div>
+          <div class="opts">
+            <div class="opt on" data-n="1"><div><b>Use a partner integration</b><span>Shopify, WooCommerce, Wix, Squarespace… Connect in a few clicks, events and Conversions API set up for you.</span></div></div>
+            <div class="opt" data-n="2"><div><b>Install code manually</b><span>Copy the base code to the header of every page, then add event code.</span></div></div>
+            <div class="opt"><div><b>Email instructions</b><span>Send the code to your developer.</span></div></div>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="row"><span class="tg on">Conversions API</span><span class="sp"></span><span class="badge green">Recommended</span></div>
+          <div class="help" style="margin-top:6px">Send events from your server too, so fewer are lost.</div>
+        </div>
+      </div>
+      <div class="col" style="gap:8px">
+        <div class="small muted">Base code · in &lt;head&gt; on every page</div>
+        <div class="code" data-n="3"><span class="c">&lt;!-- Meta Pixel Code --&gt;</span>
+<span class="k">fbq</span>(<span class="s">'init'</span>, <span class="s">'123456789012345'</span>);
+<span class="k">fbq</span>(<span class="s">'track'</span>, <span class="s">'PageView'</span>);</div>
+        <div class="small muted" style="margin-top:6px">Event code · on the thank-you page</div>
+        <div class="code" data-n="4"><span class="k">fbq</span>(<span class="s">'track'</span>, <span class="s">'Purchase'</span>, {
+  value: <span class="s">650</span>,
+  currency: <span class="s">'EGP'</span>
+}, { eventID: <span class="s">'order_10482'</span> });</div>
+      </div>
+    </div>
+  </div>
+</div>

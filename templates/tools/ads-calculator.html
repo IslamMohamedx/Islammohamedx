@@ -1,0 +1,30 @@
+<div class="tool" data-tool="ads">
+  <div class="grid">
+    <label>المصروف على الإعلان (جنيه)<input type="number" min="0" step="any" inputmode="decimal" data-in="spend" value="3000"></label>
+    <label>مرات الظهور Impressions<input type="number" min="0" step="1" inputmode="numeric" data-in="imp" value="120000"></label>
+    <label>الوصول Reach <span class="hint">(اختياري، للتكرار)</span><input type="number" min="0" step="1" inputmode="numeric" data-in="reach" value="60000"></label>
+    <label>النقرات Link clicks<input type="number" min="0" step="1" inputmode="numeric" data-in="clicks" value="1500"></label>
+    <label>النتايج (أوردرات/رسايل/Leads)<input type="number" min="0" step="1" inputmode="numeric" data-in="res" value="60"></label>
+    <label>قيمة المبيعات (جنيه) <span class="hint">(اختياري، للـ ROAS)</span><input type="number" min="0" step="any" inputmode="decimal" data-in="rev" value="21000"></label>
+  </div>
+  <div class="outs" aria-live="polite">
+    <div class="out"><span>CPM: تكلفة الألف ظهور</span><b data-out="cpm">-</b></div>
+    <div class="out"><span>CTR: نسبة النقر</span><b data-out="ctr">-</b></div>
+    <div class="out"><span>CPC: تكلفة النقرة</span><b data-out="cpc">-</b></div>
+    <div class="out"><span>CVR: معدل التحويل من النقرة</span><b data-out="cvr">-</b></div>
+    <div class="out"><span>CPA: تكلفة النتيجة</span><b data-out="cpa">-</b></div>
+    <div class="out"><span>ROAS: العائد على الإعلان</span><b data-out="roas">-</b></div>
+    <div class="out"><span>Frequency: التكرار</span><b data-out="freq">-</b></div>
+  </div>
+</div>
+<h2>المعادلات</h2>
+<ul>
+  <li><strong>CPM</strong> = المصروف ÷ مرات الظهور × 1000</li>
+  <li><strong>CTR</strong> = النقرات ÷ مرات الظهور × 100</li>
+  <li><strong>CPC</strong> = المصروف ÷ النقرات</li>
+  <li><strong>CVR</strong> = النتايج ÷ النقرات × 100</li>
+  <li><strong>CPA</strong> = المصروف ÷ النتايج</li>
+  <li><strong>ROAS</strong> = قيمة المبيعات ÷ المصروف</li>
+  <li><strong>Frequency</strong> = مرات الظهور ÷ الوصول</li>
+</ul>
+<p>عايز تفهم كل رقم من دول بيقولك إيه وتعمل إيه لو طلع وحش؟ اقرا <a href="/basics/metrics/">درس الأرقام اللي لازم تفهمها</a>. ولو عايز تعرف الـ ROAS اللي يخليك متخسرش، جرّب <a href="/tools/break-even/">حاسبة التعادل</a>.</p>

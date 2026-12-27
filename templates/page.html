@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap page nolt">
+  <aside class="cnav" aria-label="خريطة الكورس">{{ cmap }}</aside>
+  <div>
+    {% if crumb %}<nav class="crumbs" aria-label="أنت هنا"><a href="/">الكورس</a><span class="sep">/</span>{% if crumb_parent %}<a href="{{ crumb_parent[0] }}">{{ crumb_parent[1] }}</a><span class="sep">/</span>{% endif %}<span>{{ crumb }}</span></nav>{% endif %}
+    <header class="mhead" style="padding-top:6px">
+      <h1>{{ h1 }}</h1>
+      {% if lede %}<p>{{ lede }}</p>{% endif %}
+    </header>
+    <div class="prose" style="max-width:none">
+{{ body }}
+    </div>
+  </div>
+</div>
+{% endblock %}

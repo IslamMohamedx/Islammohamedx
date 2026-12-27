@@ -1,0 +1,112 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>اتعلّم تعمل إعلانات <em>بتجيب نتيجة</em> على 6 منصات، من الصفر وبالصور</h1>
+      <p class="lede">كورس ميديا باينج مجاني بالعربي: فيسبوك وإنستجرام وجوجل ويوتيوب وX ولينكد إن. كل خطوة معاها صورة للشاشة، وعليها أرقام بتوريك تدوس فين بالظبط.</p>
+      <div class="cta">
+        <a class="btn btn-p" href="{{ first_url }}">ابدأ أول درس</a>
+        <a class="btn" href="#modules">شوف خريطة الكورس</a>
+      </div>
+      <div class="facts" aria-label="الكورس في أرقام">
+        <span><b>{{ n_lessons }}</b>درس</span>
+        <span><b>{{ n_figs }}</b>صورة توضيحية</span>
+        <span><b>6</b>منصات</span>
+        <span><b>0</b>جنيه، مجاني</span>
+      </div>
+    </div>
+    <nav class="keyboard" aria-label="أجزاء الكورس">
+      {% for row in key_rows %}<div class="krow">
+        {% for m in row %}<a class="key{% if m.cap == 'Enter' %} wide{% endif %}" href="/{{ m.key }}/" style="--m:{{ m.color }}">
+          <span class="cap">Ctrl + <b>{{ m.cap }}</b></span>
+          <span class="nm">{{ m.title }}</span>
+          <span class="ct">{{ m.lessons|length|ar_n("درس", "دروس") }}</span>
+        </a>{% endfor %}
+      </div>{% endfor %}
+    </nav>
+  </div>
+</section>
+
+<section class="sect alt" id="modules">
+  <div class="wrap">
+    <h2>خريطة الكورس</h2>
+    <p class="sub">ابدأ بالأساسيات حتى لو ناوي تعلن على منصة واحدة، وبعدين ادخل على المنصة اللي تهمك. كل جزء في آخره اختبار صغير.</p>
+    <div class="mods">
+      {% for m in MODULES %}<a class="mod" href="/{{ m.key }}/" style="--m:{{ m.color }}" data-module-card="{{ m.key }}">
+        <div><span class="kc sm m">Ctrl</span><span class="kplus">+</span><span class="kc sm">{{ m.cap }}</span></div>
+        <h3>{{ m.full }}</h3>
+        <p>{{ m.pitch }}</p>
+        <div class="bar" aria-hidden="true"><span></span></div>
+        <div class="meta"><span>{{ m.lessons|length|ar_n("درس", "دروس") }}</span><span>{{ m.minutes|ar_n("دقيقة", "دقايق") }} قراءة</span></div>
+      </a>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sect">
+  <div class="wrap">
+    <h2>الدروس ماشية إزاي؟</h2>
+    <p class="sub">كل درس مكتوب بالمصري وبيمشي معاك خطوة بخطوة. مفيش كلام نظري من غير ما تعرف تطبقه.</p>
+    <div class="how">
+      <div><span class="kc m">1</span><h3>صورة لكل شاشة</h3><p>كل خطوة معاها رسم للشاشة بأسامي الزراير زي ما هي على المنصة، وعليه أرقام تقولك تدوس فين.</p></div>
+      <div><span class="kc m">2</span><h3>أمثلة من السوق المصري</h3><p>الأمثلة بالجنيه وعلى بيزنس شبهك: متجر بيبيع بالدفع عند الاستلام، عيادة، مطعم، شركة خدمات.</p></div>
+      <div><span class="kc m">3</span><h3>اختبار وشهادة</h3><p>في آخر كل جزء 5 أسئلة. خلّص الأجزاء واختباراتها وخد شهادة إتمام باسمك.</p></div>
+    </div>
+    <div class="sample" style="margin-top:34px">
+      <figure class="fig" style="margin:0">
+        <a href="/assets/fig/{{ sample.id }}.webp" data-lb><img src="/assets/fig/{{ sample.id }}-1x.webp" srcset="/assets/fig/{{ sample.id }}-1x.webp {{ sample.w }}w, /assets/fig/{{ sample.id }}.webp {{ sample.w * 2 }}w" sizes="(min-width: 900px) 700px, 100vw" width="{{ sample.w }}" height="{{ sample.h }}" alt="{{ sample.alt }}" loading="lazy" decoding="async"></a>
+      </figure>
+      <div>
+        <h3 style="font-size:22px;margin-bottom:10px">مثال من درس إنشاء حملة فيسبوك</h3>
+        <div class="prose">
+          <ol class="steps">
+            <li>اختار <code>Auction</code> في <code>Buying type</code>.</li>
+            <li>اختار الهدف اللي يناسبك، هنا <code>Sales</code> عشان متجر.</li>
+            <li>دوس <code>Continue</code> عشان تكمّل إعدادات الحملة.</li>
+          </ol>
+        </div>
+        <a class="btn" href="/meta/campaign/">افتح الدرس كامل</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{ adbreak }}
+
+<section class="sect alt">
+  <div class="wrap">
+    <h2>هتطلع من الكورس عارف تعمل إيه؟</h2>
+    <div class="prose" style="max-width:none">
+      <ul>
+        <li>تفتح حساب إعلاني صح على كل منصة، وتضيف طريقة الدفع من مصر من غير ما الكارت يترفض.</li>
+        <li>تركّب البيكسل وتتبع التحويلات عشان تعرف كل جنيه راح فين ورجّع إيه.</li>
+        <li>تعمل حملات رسايل واتساب ومبيعات وLeads على فيسبوك وإنستجرام، وحملات بحث على جوجل، وإعلانات فيديو على يوتيوب.</li>
+        <li>تحسب أعلى تكلفة أوردر تقدر تدفعها، وتعرف إمتى تقفل إعلان وإمتى تكبّره.</li>
+        <li>تعلن على X ولينكد إن لو بيزنسك محتاجهم، وتعرف إمتى متعلنش عليهم أصلًا.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sect">
+  <div class="wrap faq">
+    <h2>أسئلة بتتسأل كتير</h2>
+    {% for q, a in faq %}<details><summary>{{ q }}</summary><p>{{ a }}</p></details>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="sect alt">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between">
+    <div>
+      <h2>جاهز تبدأ؟</h2>
+      <p class="sub" style="margin:8px 0 0">أول درس ياخد منك 8 دقايق. ولو عايز حد يعمل الإعلانات بدالك، CTRL موجودة.</p>
+    </div>
+    <div class="cta" style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn btn-p" href="{{ first_url }}">ابدأ الكورس</a>
+      <a class="btn btn-wa" href="{{ wa(WA_RUN) }}" target="_blank" rel="noopener" data-wa="home-end">{{ wa_icon }}<span>خلّي CTRL تدير إعلاناتك</span></a>
+    </div>
+  </div>
+</section>
+{% endblock %}

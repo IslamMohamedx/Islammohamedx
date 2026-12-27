@@ -1,0 +1,21 @@
+<div class="cert-wrap" data-cert>
+  <div>
+    <h2 style="margin-top:0">تقدمك</h2>
+    <ul class="cmap" style="list-style:none;padding:0">
+      {% for m in MODULES %}<li style="display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)" data-cert-mod="{{ m.key }}"><span><span class="kc sm" style="--m:{{ m.color }}">{{ m.cap }}</span> {{ m.full }}</span><span class="st" style="color:var(--muted)">لسه</span></li>
+      {% endfor %}
+    </ul>
+    <p data-cert-summary style="color:var(--soft)"></p>
+    <label style="display:flex;flex-direction:column;gap:6px;font-weight:500;color:var(--soft);margin-top:14px">اسمك زي ما عايزه يتكتب في الشهادة
+      <input id="cert-name" maxlength="40" autocomplete="name" style="font:500 17px var(--f);color:var(--text);background:var(--ink2);border:1px solid var(--line2);border-radius:12px;padding:12px 14px">
+    </label>
+    <p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
+      <button class="btn btn-p" type="button" data-cert-make>اعمل الشهادة</button>
+      <a class="btn" href="#" data-cert-dl hidden download="ctrl-media-buying-certificate.png">نزّل الشهادة</a>
+    </p>
+    <p style="font-size:13.5px;color:var(--muted)">الشهادة بتتعمل على جهازك ومش بتتبعت لأي حد. دي شهادة إتمام من موقع الكورس، مش شهادة معتمدة من أي منصة أو جهة رسمية. النجاح في كل اختبار: {{ pass_mark }} من 5 أو أكتر.</p>
+  </div>
+  <div>
+    <canvas id="cert" width="1600" height="1130" aria-label="معاينة الشهادة"></canvas>
+  </div>
+</div>

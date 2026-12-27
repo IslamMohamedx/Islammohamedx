@@ -1,0 +1,17 @@
+<aside class="adbreak{% if b.img and not b.wide_img %} has-img{% endif %}" aria-label="فاصل إعلاني من راعي الكورس" data-adbreak="{{ b.key }}">
+  <div class="ah"><span><b>فاصل إعلاني</b> · هذا الشرح برعاية {{ logo }}<span class="visually-hidden">CTRL Solutions</span></span><span>{% if context == 'lesson' %}الدرس بيكمل تحت{% else %}من راعي الكورس{% endif %}</span></div>
+  <div class="ab">
+    <div>
+      <h3>{{ b.title }}</h3>
+      <p>{{ b.text }}</p>
+      {% if b.stats %}<div class="stats">{% for v, t in b.stats %}<div class="st"><b>{{ v }}</b><span>{{ t }}</span></div>{% endfor %}</div>{% endif %}
+      {% if b.img and b.wide_img %}<img src="{{ b.img[0] }}" width="{{ b.img[1] }}" height="{{ b.img[2] }}" alt="{{ b.img[3] }}" loading="lazy" decoding="async" style="margin:0 0 16px;width:100%">{% endif %}
+      <div class="acts">
+        <a class="btn btn-wa btn-sm" href="{{ wa(b.msg) }}" target="_blank" rel="noopener" data-wa="adbreak-{{ b.key }}">{{ wa_icon }}<span>{{ b.cta }}</span></a>
+        {% if b.link %}<a class="btn btn-sm" href="{{ b.link[0] }}" rel="noopener">{{ b.link[1] }}</a>{% else %}<a class="btn btn-sm" href="/about-ctrl/">إنجازات CTRL</a>{% endif %}
+      </div>
+      {% if b.stats %}<p class="fine">الأرقام من Ads Manager وMeta Business Suite لحسابات وصفحات بتديرها CTRL Solutions، زي ما هي على موقعنا.</p>{% endif %}
+    </div>
+    {% if b.img and not b.wide_img %}<img src="{{ b.img[0] }}" width="{{ b.img[1] }}" height="{{ b.img[2] }}" alt="{{ b.img[3] }}" loading="lazy" decoding="async">{% endif %}
+  </div>
+</aside>

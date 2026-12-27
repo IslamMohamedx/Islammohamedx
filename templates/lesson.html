@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap page">
+  <aside class="cnav" aria-label="خريطة الكورس">{{ cmap }}</aside>
+  <article>
+    <nav class="crumbs" aria-label="أنت هنا">
+      <a href="/">الكورس</a><span class="sep">/</span><a href="/{{ m.key }}/">{{ m.full }}</a><span class="sep">/</span><span>الدرس {{ idx }}</span>
+    </nav>
+    <header class="lhead">
+      <div class="tag"><span class="kc m">Ctrl</span><span class="kplus">+</span><span class="kc">{{ m.cap }}</span><span>{{ m.title }}: الدرس {{ idx }} من {{ total }}</span></div>
+      <h1>{{ l.title }}</h1>
+      <p class="summary">{{ l.desc }}</p>
+      <div class="info"><span>{{ l.minutes|ar_n("دقيقة", "دقايق") }} قراءة</span>{% if l.nfigs %}<span>{{ l.nfigs|ar_n("صورة توضيحية", "صور توضيحية") }}</span>{% endif %}<span>آخر تحديث: {{ l.updated_ar }}</span></div>
+    </header>
+    {% if l.heads %}<section class="learn" aria-label="محتوى الدرس"><h2>في الدرس ده</h2><ul>{% for h in l.heads %}<li>{{ h.text }}</li>{% endfor %}</ul></section>{% endif %}
+    <div class="prose">
+{{ l.html }}
+    </div>
+    <div class="done-row">
+      <p>خلّصت الدرس؟ علّم عليه عشان تتابع تقدمك في الكورس.</p>
+      <button class="btn markdone" type="button" aria-pressed="false" data-done="{{ page.lid }}">خلّصت الدرس ده</button>
+    </div>
+    <nav class="pn" aria-label="الدرس اللي قبله واللي بعده">
+      {% if prev %}<a href="{{ prev.url }}" rel="prev"><small>الدرس اللي فات</small><b>{{ prev.nav }}</b></a>{% endif %}
+      {% if nxt %}<a class="nx" href="{{ nxt.url }}" rel="next"><small>{{ nxt.label }}</small><b>{{ nxt.nav }}</b></a>{% endif %}
+    </nav>
+  </article>
+  {% if l.heads %}<aside class="toc" aria-label="أقسام الدرس"><h2>أقسام الدرس</h2>{% for h in l.heads %}<a href="#{{ h.id }}">{{ h.text }}</a>{% endfor %}</aside>{% endif %}
+</div>
+{% endblock %}
