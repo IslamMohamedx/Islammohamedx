@@ -10,9 +10,9 @@
   "hash": "d944d1a62da0c8f5"
  },
  "ad-copy-examples": {
-  "date": "2026-12-25",
+  "date": "2026-12-27",
   "first": "2026-12-16",
-  "hash": "98b7c9f0b1a8f4fa"
+  "hash": "309191048c817d2e"
  },
  "ad-sizes": {
   "date": "2026-12-17",
@@ -40,9 +40,9 @@
   "hash": "5eba6cb0a49a6530"
  },
  "industries": {
-  "date": "2026-12-18",
+  "date": "2026-12-27",
   "first": "2026-12-15",
-  "hash": "073ec729db636f25"
+  "hash": "8f15d174fd2ff2e0"
  },
  "media-buyer": {
   "date": "2026-12-16",
@@ -93,6 +93,11 @@
   "date": "2026-12-24",
   "first": "2026-12-18",
   "hash": "ec8a8c024cf216c4"
+ },
+ "teacher-ads": {
+  "date": "2026-12-27",
+  "first": "2026-12-27",
+  "hash": "7fa622c19d19da84"
  },
  "tiktok-ads": {
   "date": "2026-12-27",
