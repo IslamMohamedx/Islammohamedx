@@ -362,7 +362,7 @@ def main():
     # ---- certificate
     body = env.get_template("certificate_body.html").render(MODULES=MODULES, pass_mark=PASS_MARK)
     page = {"title": "شهادة إتمام كورس الميديا باينج | برعاية CTRL Solutions", "desc": "خلّص دروس الكورس واختبارات الأجزاء واطبع شهادة إتمام باسمك من كورس الميديا باينج المجاني.",
-            "url": S["base"] + "/certificate/", "og": "certificate.jpg", "nav": "cert", "jsonld": ld(org, crumbs_ld([("الكورس", "/"), ("الشهادة", "/certificate/")]))}
+            "url": S["base"] + "/certificate/", "og": "certificate.jpg", "nav": "cert", "noads": True, "jsonld": ld(org, crumbs_ld([("الكورس", "/"), ("الشهادة", "/certificate/")]))}
     og_jobs.append(("certificate.jpg", "شهادة إتمام كورس الميديا باينج", None))
     write("/certificate/", "page.html", page, h1="شهادة إتمام الكورس", lede="خلّص الاختبارات الثمانية (4 من 5 في كل اختبار) واكتب اسمك، والشهادة تتعمل على جهازك وتنزلها صورة.",
           crumb="الشهادة", body=Markup(body))
@@ -383,7 +383,7 @@ def main():
             "url": S["base"] + "/privacy/", "og": "home.jpg", "nav": "", "jsonld": ld(org)}
     write("/privacy/", "page.html", page, h1="سياسة الخصوصية", crumb="سياسة الخصوصية", body=Markup(body))
     pages.append(("/privacy/", lastmod(state, "/privacy/", body), "0.2"))
-    page = {"title": "الصفحة مش موجودة | كورس الميديا باينج", "desc": "الصفحة دي مش موجودة.", "url": S["base"] + "/404.html", "og": "home.jpg", "robots": "noindex", "jsonld": ld(org)}
+    page = {"title": "الصفحة مش موجودة | كورس الميديا باينج", "desc": "الصفحة دي مش موجودة.", "url": S["base"] + "/404.html", "og": "home.jpg", "robots": "noindex", "noads": True, "jsonld": ld(org)}
     write("/404.html", "page.html", page, h1="الصفحة دي مش موجودة", lede="يمكن اللينك اتغير. ابدأ من خريطة الكورس.",
           body=Markup('<p><a class="btn btn-p" href="/">الرئيسية</a> <a class="btn" href="/#modules">خريطة الكورس</a></p>'))
 

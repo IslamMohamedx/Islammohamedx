@@ -7,6 +7,7 @@ SITE = {
     "tagline": "من الصفر لحد ما تعمل إعلانات بتجيب نتيجة على 6 منصات",
     "ga4": "G-E9BB37T159",
     "pixel": "1448483040694647",
+    "adsense": "ca-pub-2905176507153890",  # AdSense account ystars94@gmail.com (site ctrlsolutions-eg.com)
     "wa": "islammohamedx",
     "main": "https://ctrlsolutions-eg.com/ar/",
     "updated": "2026-12-27",
