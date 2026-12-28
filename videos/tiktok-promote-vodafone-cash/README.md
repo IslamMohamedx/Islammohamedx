@@ -1,0 +1,3 @@
+Short vertical video (1080 × 1920, 30 fps, 30 s, silent) «ازاي تروّج فيديو تيك توك بفودافون كاش», made 2026-12-28 for TikTok / YouTube Shorts / Reels, linking to /tiktok-promote/ (Google's page 1 for «ترويج تيك توك فودافون كاش» is mostly TikTok videos).
+Facts on screen come from the sources on that page (TikTok's Promote payment methods and mobile fees, TikTok coins help (app store, 18+), Google Play's Egypt payment methods (cards, mobile phone billing with Vodafone and e&), Vodafone's online card terms, our packages and the 10,000 advice for a full TikTok week).
+Render: `cd videos/tiktok-promote-vodafone-cash && node render.js` (Playwright Chromium + ffmpeg) → final.mp4. Same style and renderer as videos/pay-vodafone-cash.
