@@ -10,9 +10,9 @@
   "hash": "d944d1a62da0c8f5"
  },
  "ad-copy-examples": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "first": "2026-12-16",
-  "hash": "d22729bcceefaf50"
+  "hash": "f586f8819d9e3b38"
  },
  "ad-sizes": {
   "date": "2026-12-17",
@@ -24,15 +24,20 @@
   "first": "2026-12-17",
   "hash": "149b6daecb31251e"
  },
+ "delivery-ads": {
+  "date": "2026-12-29",
+  "first": "2026-12-29",
+  "hash": "1d3c2e001cc720c2"
+ },
  "facebook-instagram-ads": {
   "date": "2026-12-16",
   "first": "2026-12-15",
   "hash": "6c7592454195edc0"
  },
  "google-ads": {
-  "date": "2026-12-16",
+  "date": "2026-12-29",
   "first": "2026-12-15",
-  "hash": "81be195674ee3eb2"
+  "hash": "3ec13315ac0d89f2"
  },
  "how-to-make-ad": {
   "date": "2026-12-17",
@@ -65,9 +70,9 @@
   "hash": "5b51ebe14925619a"
  },
  "pay-without-visa": {
-  "date": "2026-12-27",
+  "date": "2026-12-29",
   "first": "2026-12-15",
-  "hash": "a31fca2780a5daa0"
+  "hash": "55f59f6f13452a56"
  },
  "price-on-private": {
   "date": "2026-12-17",
@@ -80,9 +85,9 @@
   "hash": "377a851feb0eeee7"
  },
  "restaurant-marketing": {
-  "date": "2026-12-17",
+  "date": "2026-12-29",
   "first": "2026-12-17",
-  "hash": "fb258da90b828b6a"
+  "hash": "08fe5d31070f4171"
  },
  "sell-online": {
   "date": "2026-12-17",
@@ -90,14 +95,14 @@
   "hash": "16ada14f91f98c2d"
  },
  "shop-marketing": {
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "first": "2026-12-18",
-  "hash": "ec8a8c024cf216c4"
+  "hash": "89b0e6a19c61a648"
  },
  "teacher-ads": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "first": "2026-12-27",
-  "hash": "7dcab191b773cf1c"
+  "hash": "cc553c53b21ba89e"
  },
  "tiktok-ads": {
   "date": "2026-12-27",
