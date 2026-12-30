@@ -6,8 +6,41 @@
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var isAr = root.lang === "ar";
 
+  /* Meta Pixel: events wait in a queue, and Meta's file loads when the browser is free after the first
+     touch or scroll, or 3 s after the page is ready, so it does not slow the page down */
+  var pixelNow = function () {};
+  (function (w) {
+    if (w.fbq) return;
+    var asked = false, n = w.fbq = function () { if (n.callMethod) n.callMethod.apply(n, arguments); else n.queue.push(arguments); };
+    if (!w._fbq) w._fbq = n;
+    n.push = n; n.loaded = true; n.version = "2.0"; n.queue = [];
+    n("init", "1730451891854601");
+    n("track", "PageView");
+    var sv = location.pathname.match(/\/services\/([^\/]+)\//);
+    if (sv) n("track", "ViewContent", { content_name: sv[1], content_category: "service" });
+    function load() {
+      if (asked) return;
+      asked = true;
+      var f = doc.createElement("script");
+      f.async = true; f.src = "https://connect.facebook.net/en_US/fbevents.js";
+      doc.head.appendChild(f);
+    }
+    pixelNow = load;
+    function soon() {
+      if (w.requestIdleCallback) w.requestIdleCallback(load, { timeout: 1500 });
+      else setTimeout(load, 300);
+    }
+    ["pointerdown", "touchstart", "scroll", "keydown"].forEach(function (t) { w.addEventListener(t, soon, { once: true, passive: true }); });
+    setTimeout(soon, 3000);
+  })(window);
+
   function track(name, params) {
-    try { if (typeof window.gtag === "function") window.gtag("event", name, params || {}); } catch (e) {}
+    params = params || {};
+    try { if (typeof window.gtag === "function") window.gtag("event", name, params); } catch (e) {}
+    try {
+      if (name === "click_whatsapp") { window.fbq("track", "Contact", { content_name: params.label || "" }); pixelNow(); }
+      if (name === "generate_lead") { window.fbq("track", "Lead", { content_name: params.services || "" }); pixelNow(); }
+    } catch (e) {}
   }
 
   /* header state */
