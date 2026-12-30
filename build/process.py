@@ -13,6 +13,7 @@ items = {
  'moez': (f'{R}/mo3ez-vol1.mov', 12.0),
  'freshii': (f'{R}/freshii.mp4', 1.0),
  'davinci': (f'{R}/davinci.mov', 4.0),
+ 'dd-wholesale': (f'{R}/ig/DbS_3m6MM4b.mp4', 2.0),
 }
 only = sys.argv[1:] or list(items)
 def run(cmd):
