@@ -9,14 +9,14 @@ Live on:
 
 ## Items
 
-The list lives in `build/gen.py` (`R`): 17 reels, in display order.
-- 10 self-hosted videos (CTRL watermark top-right): sama-opening, prizero-surface, euro-brands, dd-china,
-  prizero-latitude, hefny-mix, moez, one-day, freshii, davinci
+The list lives in `build/gen.py` (`R`): 18 reels, in display order.
+- 11 self-hosted videos (CTRL watermark top-right): sama-opening, prizero-surface, euro-brands, dd-china,
+  prizero-latitude, dd-wholesale, hefny-mix, moez, one-day, freshii, davinci
 - 3 Facebook reels of Zakharef Al Nasr (embedded with the official video plugin)
 - 4 Instagram reels by Mostafa Hefny (embedded with the official Instagram embed)
 
 View counts were read from Instagram and Facebook on 30 December 2026 and are written into `R`.
-The total on the page (1.5M+) is their sum. Reels under 10K views show no badge.
+The total on the page (1.6M+, from 1,615K) is their sum; it is written by hand in `gen.py` (`total_n`). Reels under 10K views show no badge.
 
 ## Pipeline
 
