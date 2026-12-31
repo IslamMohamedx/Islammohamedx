@@ -5,7 +5,7 @@ Static site generator (Python 3 + Jinja2 + Pillow). `python3 build.py` → `dist
 - templates/: base/home/page/404 + parts (packages, faq, lead form, logos strip).
 - static/: site.css, site.js (receipt tabs, lead form → WhatsApp, GA4 + Meta pixel 3745542455604817 events), htaccess, IndexNow key.
 - lastmod.json: date of the last real content change per page, written by build.py and used in the sitemap. Commit it with every change.
-- build_og/: share images, one per page (og-<slug>.jpg), made by `python3 tools/og.py [slug ...]`. Images are cached for a year: a changed image needs a new file name.
+- build_og/: share images, one per page (og-<slug>.jpg), made by `python3 tools/og.py [slug ...]`. Images are cached for a year: a changed image needs a new file name (`python3 tools/og.py <slug>@2` writes og-<slug>-2.jpg, build.py takes the highest number; git rm the old one).
 - tools/: check.py (links, JSON-LD, H1, titles), deploy.py (TUS upload of changed files), formtest.js (lead form, tracking, calculators, picture tool, copy buttons), og.py, sheet.py (sizes cheat sheet, JPG and PDF), indexnow.py, suggest.py (Google autocomplete).
 - Page options in content.py: `goal` (lead form default), `article` (guide: Article markup + update date), `packages_first`, `ghost` (second hero button), `wide`. Helpers: tpl() ready ad text with a copy button, breakeven() orders calculator, offer_calc() discount calculator (restaurants by default; PIECE words for shops), cod_calc() cash-on-delivery profit (selling online), resizer() picture-size tool and safe_area() drawing (sizes), src() official source link. build.py wraps sizes like «1080 × 1350» so Arabic text does not flip them.
 

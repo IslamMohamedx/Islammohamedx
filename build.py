@@ -107,9 +107,11 @@ def lastmod(state, slug, content):
 
 
 def share_image(slug):
-    """Share image of a page (tools/og.py makes them); the site one when the page has none."""
-    f = f"og-{slug}.jpg"
-    return f if os.path.exists(os.path.join(ROOT, "build_og", f)) else "og-e3lan.jpg"
+    """Share image of a page (tools/og.py makes them): og-<slug>-<n>.jpg with the highest n (a new name for a changed
+    image, because images are cached for a year), else og-<slug>.jpg, else the site one."""
+    pat = re.compile(rf"og-{re.escape(slug)}(?:-(\d+))?\.jpg$")
+    found = [(int(m.group(1) or 0), f) for f in os.listdir(os.path.join(ROOT, "build_og")) if (m := pat.match(f))]
+    return max(found)[1] if found else "og-e3lan.jpg"
 
 
 def date_ar(iso):

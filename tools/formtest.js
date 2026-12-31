@@ -2,7 +2,7 @@ const {chromium}=require('playwright');
 (async()=>{
   const base=process.argv[2]; const b=await chromium.launch(); let fail=0;
   const ok=(n,c,x='')=>{console.log((c?'PASS ':'FAIL ')+n,x); if(!c) fail++;};
-  for(const path of ['how-to-make-ad/','','tiktok-ads/','packages/','tiktok-promote/','pay-without-visa/','ad-copy-examples/','ad-sizes/','restaurant-marketing/','price-on-private/','sell-online/','clinic-marketing/','shop-marketing/','teacher-ads/','delivery-ads/','ramadan-marketing/']){
+  for(const path of ['how-to-make-ad/','','tiktok-ads/','packages/','tiktok-promote/','pay-without-visa/','ad-copy-examples/','ad-sizes/','restaurant-marketing/','price-on-private/','sell-online/','clinic-marketing/','shop-marketing/','teacher-ads/','delivery-ads/','ramadan-marketing/','salon-ads/']){
     const c=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,locale:'ar-EG'});
     const pg=await c.newPage(); const reqs=[];
     await pg.addInitScript(()=>{window.__opened=[];window.open=u=>{window.__opened.push(u);return {}}});

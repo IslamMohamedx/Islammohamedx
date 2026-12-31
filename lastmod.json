@@ -10,9 +10,9 @@
   "hash": "d944d1a62da0c8f5"
  },
  "ad-copy-examples": {
-  "date": "2026-12-29",
+  "date": "2026-12-31",
   "first": "2026-12-16",
-  "hash": "f586f8819d9e3b38"
+  "hash": "0f8fe4da384044cc"
  },
  "ad-sizes": {
   "date": "2026-12-17",
@@ -45,9 +45,9 @@
   "hash": "5eba6cb0a49a6530"
  },
  "industries": {
-  "date": "2026-12-27",
+  "date": "2026-12-31",
   "first": "2026-12-15",
-  "hash": "8f15d174fd2ff2e0"
+  "hash": "d748957ae3f1c254"
  },
  "media-buyer": {
   "date": "2026-12-16",
@@ -85,14 +85,19 @@
   "hash": "b7faf81d88b1acdb"
  },
  "ramadan-marketing": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "first": "2026-12-30",
-  "hash": "f5b31957e0fa801f"
+  "hash": "a538a5a171ff30ef"
  },
  "restaurant-marketing": {
   "date": "2026-12-30",
   "first": "2026-12-17",
   "hash": "ca9b61676b6777b6"
+ },
+ "salon-ads": {
+  "date": "2026-12-31",
+  "first": "2026-12-31",
+  "hash": "7c1f6f0052537919"
  },
  "sell-online": {
   "date": "2026-12-17",
@@ -105,9 +110,9 @@
   "hash": "a4680bea26091f4b"
  },
  "teacher-ads": {
-  "date": "2026-12-29",
+  "date": "2026-12-31",
   "first": "2026-12-27",
-  "hash": "cc553c53b21ba89e"
+  "hash": "7ae7bbfef5430e8e"
  },
  "tiktok-ads": {
   "date": "2026-12-27",

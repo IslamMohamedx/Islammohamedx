@@ -1,5 +1,6 @@
 """Share images (WhatsApp, Facebook...) for each page -> build_og/og-<slug>.jpg. Usage: python3 tools/og.py [slug ...]
-Images are cached for a year on the site: to change one that is already live, give it a new file name."""
+Images are cached for a year on the site: to change one that is already live, give it a new file name:
+python3 tools/og.py <slug>@2 writes og-<slug>-2.jpg (build.py uses the highest number); git rm the old file."""
 import os, re, sys
 from playwright.sync_api import sync_playwright
 
@@ -29,8 +30,9 @@ PAGES = {
     "price-on-private": ("«السعر على الخاص» مخالفة: الغرامة كام؟", "القانون بيقول إيه، وتكتب السعر إزاي.", "بدل «على الخاص» اكتب", ["[المنتج] بـ [350] جنيه", "التوصيل [60] جنيه", "المقاسات وأسعارها", "العرض لحد [الخميس]"]),
     "sell-online": ("إزاي تبيع أونلاين من البيت في مصر", "من أول صفحة لأول أوردر، ومعاها حاسبة مكسب.", "الخطوات", ["المنتج والمكسب", "الصفحة والتصوير", "الشحن والاستلام", "أول إعلان"]),
     "clinic-marketing": ("تسويق العيادات: إعلانات تجيب حجوزات", "الترخيص، والكلام الممنوع، ونماذج جاهزة.", "قبل ما تعلن", ["ترخيص الإعلان", "خدمة واحدة في الإعلان", "العنوان والمواعيد والسعر", "حد يرد ويأكد الحجز"]),
-    "teacher-ads": ("إعلان مدرس ودروس خصوصية", "14 صيغة جاهزة، وإعلان ممول يوصل لأولياء الأمور.", "إعلان مدرس", ["المادة والصف", "المكان أو أونلاين", "المواعيد والسعر", "الحجز على الواتساب"]),
+    "teacher-ads": ("إعلان مدرس ودروس خصوصية", "صيغ جاهزة لكل المواد، وإعلان ممول يوصل لأولياء الأمور.", "إعلان مدرس", ["المادة والصف", "المكان أو أونلاين", "المواعيد والسعر", "الحجز على الواتساب"]),
     "delivery-ads": ("صيغة إعلان توصيل طلبات ودليفري", "14 نموذج جاهز، وإعلان ممول لمنطقتك بس.", "إعلان توصيل", ["المناطق اللي بتوصّلها", "سعر المشوار", "المواعيد ووقت الوصول", "الطلب على الواتساب"]),
+    "salon-ads": ("إعلان صالون حلاقة وكوافير", "17 صيغة جاهزة، وإعلان ممول يوصل للي حوالين الصالون.", "إعلان صالون", ["الخدمة والسعر", "العنوان والمواعيد", "صور من شغلك", "الحجز على الواتساب"]),
     "ramadan-marketing": ("أفكار تسويقية لرمضان 2027", "عروض وإعلانات جاهزة للمحلات والمطاعم، وخطة لحد العيد.", "قبل رمضان", ["اختار عرض واحد", "صوّر واحسب مكسبك", "ابدأ الإعلان بدري", "زوّد في العشر الأواخر"]),
     "shop-marketing": ("طرق جذب الزبائن للمحل", "12 فكرة تزوّد مبيعات محلك، ومعاها حاسبة للعروض.", "ابدأ بإيه؟", ["يافطة وسعر واضح", "خرايط جوجل", "واتساب بيزنس", "إعلان حوالين المحل"]),
     "media-buyer": ("ميديا باير في مصر: تختاره إزاي؟", "بيعمل إيه، وبيتحاسب إزاي، و7 أسئلة قبل ما تتفق.", "اسأله", ["كام بيروح للإعلان؟", "هشوف الأرقام منين؟", "محتاج الباسورد؟", "بتضمن رقم؟"]),
@@ -52,14 +54,16 @@ with sync_playwright() as pw:
     b = pw.chromium.launch()
     pg = b.new_page(viewport={"width": 1200, "height": 630})
     tmp = os.path.join(ROOT, "build_og", "_tmp.html")
-    for slug in (sys.argv[1:] or PAGES):
+    for arg in (sys.argv[1:] or PAGES):
+        slug, _, ver = arg.partition("@")
+        name = f"og-{slug}-{ver}.jpg" if ver else f"og-{slug}.jpg"
         open(tmp, "w", encoding="utf-8").write(page_html(*PAGES[slug]))
         pg.goto("file://" + os.path.abspath(tmp))
         pg.evaluate("document.fonts.ready")
         # no divider after the last card line, and some air under the logo
         pg.add_style_tag(content=".r .row:last-child{border-bottom:0}svg{display:block;margin-bottom:26px}")
         pg.wait_for_timeout(150)
-        pg.screenshot(path=os.path.join(ROOT, "build_og", f"og-{slug}.jpg"), type="jpeg", quality=80)
-        print("og", slug, os.path.getsize(os.path.join(ROOT, "build_og", f"og-{slug}.jpg")))
+        pg.screenshot(path=os.path.join(ROOT, "build_og", name), type="jpeg", quality=80)
+        print("og", name, os.path.getsize(os.path.join(ROOT, "build_og", name)))
     os.remove(tmp)
     b.close()
