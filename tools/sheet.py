@@ -1,10 +1,10 @@
-"""Cheat sheet of post sizes (page /ad-sizes/) -> src_assets/guides/social-media-sizes-2026.jpg and .pdf
+"""Cheat sheet of post sizes (page /ad-sizes/) -> src_assets/guides/social-media-sizes-2027.jpg and .pdf
 Images are cached for a year on the site: to change one that is already live, give it a new file name."""
 import os
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-NAME = "social-media-sizes-2026"
+NAME = "social-media-sizes-2027"
 # name, size, width:height used for the small shape
 ROWS = [("بوست فيسبوك وإنستجرام", "1080 × 1350", 4, 5), ("بوست مربع وكاروسيل", "1080 × 1080", 1, 1),
         ("ستوري فيسبوك وإنستجرام وواتساب", "1080 × 1920", 9, 16), ("ريلز وتيك توك وشورتس", "1080 × 1920", 9, 16),
@@ -20,7 +20,7 @@ def shape(w, h, name):
 
 
 rows = "".join(f'<div class="row"><span class="s">{shape(w, h, n)}</span><b>{n}</b><em dir="ltr">{s}</em></div>' for n, s, w, h in ROWS)
-html = f"""<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>مقاسات السوشيال ميديا 2026</title><style>
+html = f"""<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>مقاسات السوشيال ميديا 2027</title><style>
 @font-face{{font-family:A;font-weight:400 800;src:url(../fonts/alexandria-arabic.woff2);unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFC}}
 @font-face{{font-family:A;font-weight:400 800;src:url(../fonts/alexandria-latin.woff2);unicode-range:U+0000-00FF}}
 *{{box-sizing:border-box}}@page{{margin:0;size:1080px 1350px}}
@@ -36,7 +36,7 @@ b{{font-size:30px;font-weight:700;flex:1}}
 em{{font-style:normal;font-weight:800;font-size:33px;background:#FFC93C;border-radius:10px;padding:5px 16px;white-space:nowrap}}
 .f{{display:flex;justify-content:space-between;align-items:center;color:#fff;font-size:25px;font-weight:600;margin-top:28px}}
 .f svg{{height:52px;width:auto;color:#fff}} a{{color:#fff;text-decoration:none}}
-</style><body><h1>مقاسات السوشيال ميديا 2026</h1><p>بالبكسل، والرقم اللي على الشمال هو العرض</p><div class="card">{rows}</div>
+</style><body><h1>مقاسات السوشيال ميديا 2027</h1><p>بالبكسل، والرقم اللي على الشمال هو العرض</p><div class="card">{rows}</div>
 <div class="f"><a href="https://e3lan.ctrlsolutions-eg.com/ad-sizes/" dir="ltr">e3lan.ctrlsolutions-eg.com/ad-sizes</a>{logo}</div></body></html>"""
 
 out = os.path.join(ROOT, "src_assets", "guides")

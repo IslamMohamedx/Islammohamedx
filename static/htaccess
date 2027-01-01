@@ -10,6 +10,8 @@ RewriteCond %{HTTP_HOST} ^(www\.)?ctrlsolutions-eg\.com$ [NC]
 RewriteRule ^(.*)$ https://e3lan.ctrlsolutions-eg.com/$1 [R=301,L]
 # Hostinger's placeholder page left in the folder
 RewriteRule ^default\.php$ https://e3lan.ctrlsolutions-eg.com/ [R=301,L]
+# the sizes cheat sheet got a new name for 2027 (the 2026 PDF was indexed)
+RewriteRule ^assets/img/guides/social-media-sizes-2026\.(jpg|pdf)$ https://e3lan.ctrlsolutions-eg.com/assets/img/guides/social-media-sizes-2027.$1 [R=301,L]
 # force HTTPS on the subdomain
 RewriteCond %{HTTPS} !=on
 RewriteRule ^(.*)$ https://e3lan.ctrlsolutions-eg.com/$1 [R=301,L]

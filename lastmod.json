@@ -10,14 +10,14 @@
   "hash": "d944d1a62da0c8f5"
  },
  "ad-copy-examples": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "first": "2026-12-16",
-  "hash": "0f8fe4da384044cc"
+  "hash": "7df4e735e056d7f6"
  },
  "ad-sizes": {
-  "date": "2026-12-17",
+  "date": "2027-01-01",
   "first": "2026-12-17",
-  "hash": "2c1e2f8ccb37d23c"
+  "hash": "6a34f64bd6d94db3"
  },
  "clinic-marketing": {
   "date": "2026-12-28",
@@ -40,14 +40,14 @@
   "hash": "3ec13315ac0d89f2"
  },
  "how-to-make-ad": {
-  "date": "2026-12-17",
+  "date": "2027-01-01",
   "first": "2026-12-15",
-  "hash": "5eba6cb0a49a6530"
+  "hash": "d25f6839f5639117"
  },
  "industries": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "first": "2026-12-15",
-  "hash": "d748957ae3f1c254"
+  "hash": "a9405c10146f007f"
  },
  "media-buyer": {
   "date": "2026-12-16",
@@ -80,9 +80,9 @@
   "hash": "5cf504da21717554"
  },
  "prices": {
-  "date": "2026-12-30",
+  "date": "2027-01-01",
   "first": "2026-12-15",
-  "hash": "b7faf81d88b1acdb"
+  "hash": "6a084c5f6c6f9c5e"
  },
  "ramadan-marketing": {
   "date": "2026-12-31",
@@ -93,6 +93,11 @@
   "date": "2026-12-30",
   "first": "2026-12-17",
   "hash": "ca9b61676b6777b6"
+ },
+ "sale-ads": {
+  "date": "2027-01-01",
+  "first": "2027-01-01",
+  "hash": "b73157f1c0a2fcfd"
  },
  "salon-ads": {
   "date": "2026-12-31",
@@ -105,9 +110,9 @@
   "hash": "16ada14f91f98c2d"
  },
  "shop-marketing": {
-  "date": "2026-12-30",
+  "date": "2027-01-01",
   "first": "2026-12-18",
-  "hash": "a4680bea26091f4b"
+  "hash": "4c556735f52d1911"
  },
  "teacher-ads": {
   "date": "2026-12-31",
