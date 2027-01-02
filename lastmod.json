@@ -10,9 +10,9 @@
   "hash": "d944d1a62da0c8f5"
  },
  "ad-copy-examples": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "first": "2026-12-16",
-  "hash": "7df4e735e056d7f6"
+  "hash": "76031cf62f455f74"
  },
  "ad-sizes": {
   "date": "2027-01-01",
@@ -45,9 +45,9 @@
   "hash": "d25f6839f5639117"
  },
  "industries": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "first": "2026-12-15",
-  "hash": "a9405c10146f007f"
+  "hash": "b00259092ac10183"
  },
  "media-buyer": {
   "date": "2026-12-16",
@@ -85,9 +85,9 @@
   "hash": "6a084c5f6c6f9c5e"
  },
  "ramadan-marketing": {
-  "date": "2026-12-31",
+  "date": "2027-01-02",
   "first": "2026-12-30",
-  "hash": "a538a5a171ff30ef"
+  "hash": "13ef35c6b08f3da9"
  },
  "restaurant-marketing": {
   "date": "2026-12-30",
@@ -129,6 +129,11 @@
   "first": "2026-12-16",
   "hash": "324b4e00419a43f1"
  },
+ "umrah-ads": {
+  "date": "2027-01-02",
+  "first": "2027-01-02",
+  "hash": "5760575b94e98828"
+ },
  "video-promotion": {
   "date": "2026-12-18",
   "first": "2026-12-15",
@@ -150,8 +155,8 @@
   "hash": "f132f41ab140e395"
  },
  "youtube-ads": {
-  "date": "2026-12-24",
+  "date": "2027-01-02",
   "first": "2026-12-16",
-  "hash": "286b4dc7bff4ce1b"
+  "hash": "c4593c3ef31a5a44"
  }
 }
